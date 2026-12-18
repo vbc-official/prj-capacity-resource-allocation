@@ -1,0 +1,17 @@
+{
+  "name": "prj-capacity-resource-allocation",
+  "displayName": "Realistic Team Capacity Planning and WIP Limit Enforcement (Hoạch định năng lực đội ngũ thực tế và áp dụng giới hạn WIP)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-capacity-resource-allocation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Realistic Team Capacity Planning and WIP Limit Enforcement | Hoạch định năng lực đội ngũ thực tế và áp dụng giới hạn WIP - Xây dựng mô hình năng lực nhóm tính đủ ngày nghỉ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-capacity-resource-allocation (Hoạch định năng lực đội ngũ thực tế và áp dụng giới hạn WIP) to my current task",
+    "Validate inputs and checklist for prj-capacity-resource-allocation"
+  ]
+}
